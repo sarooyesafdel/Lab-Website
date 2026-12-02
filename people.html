@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>People | Ealey Lab</title>
   <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="stylesheet" href="assets/style.css?v=7">
+  <link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
   <div id="site-header"></div>
@@ -48,23 +48,29 @@
   <!-- To add a person: copy one <div class="card person"> block and edit it. -->
   <section class="alt">
     <div class="container">
-      <h2>Graduate Students</h2>
-      <div class="card-row left">
-        <div class="card person">
-          <img src="images/sarooyeh-safdel.jpg" alt="Sarooyeh Safdel Langeroudi">
-          <h3>Sarooyeh Safdel Langeroudi</h3>
-          <div class="role">MSc Student (Year 1)</div>
-          <div class="links"><a href="mailto:ssafdel@torontomu.ca">Email</a><a href="https://www.linkedin.com/in/sarooyeh">LinkedIn</a></div>
+      <!-- Each "group" is one heading with its people. Groups sit side by side on wide screens. -->
+      <div class="member-groups">
+        <div class="group">
+          <h2>Graduate Students</h2>
+          <div class="card-row left">
+            <div class="card person">
+              <img src="images/sarooyeh-safdel.jpg" alt="Sarooyeh Safdel Langeroudi">
+              <h3>Sarooyeh Safdel Langeroudi</h3>
+              <div class="role">MSc Student (Year 1)</div>
+              <div class="links"><a href="mailto:ssafdel@torontomu.ca">Email</a><a href="https://www.linkedin.com/in/sarooyeh">LinkedIn</a></div>
+            </div>
+          </div>
         </div>
-      </div>
-
-      <h2 style="margin-top:56px">Research Staff</h2>
-      <div class="card-row left">
-        <div class="card person">
-          <div class="avatar">KM</div>
-          <h3>Katherine Moncada Hernandez</h3>
-          <div class="role">Lab Technician / Manager</div>
-          <div class="links"><a href="mailto:kmoncada@torontomu.ca">Email</a><a href="https://www.linkedin.com/in/katherine-moncada">LinkedIn</a></div>
+        <div class="group">
+          <h2>Research Staff</h2>
+          <div class="card-row left">
+            <div class="card person">
+              <div class="avatar">KM</div>
+              <h3>Katherine Moncada Hernandez</h3>
+              <div class="role">Lab Technician / Manager</div>
+              <div class="links"><a href="mailto:kmoncada@torontomu.ca">Email</a><a href="https://www.linkedin.com/in/katherine-moncada">LinkedIn</a></div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -83,6 +89,6 @@
   </section>
 
   <div id="site-footer"></div>
-  <script src="assets/site.js?v=7"></script>
+  <script src="assets/site.js?v=8"></script>
 </body>
 </html>

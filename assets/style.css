@@ -199,7 +199,7 @@ section:not(.alt) .paper-link { background: var(--bg-alt); }
 }
 .avatar.square { width: 220px; height: 220px; margin: 0; border-radius: 24px; font-size: 4.2rem; }
 .person { text-align: center; padding: 32px 24px; }
-.person img { width: 132px; height: 132px; margin: 0 auto 18px; border-radius: 50%; object-fit: cover; }
+.person img { width: 132px; height: 132px; margin: 0 auto 18px; border-radius: 50%; object-fit: cover; box-shadow: 0 10px 24px rgba(0,76,155,.25); }
 .person h3 { font-size: 1.08rem; margin-bottom: 4px; }
 .role { color: var(--accent-dark); font-weight: 600; font-size: .9rem; }
 .person .links { margin-top: 14px; font-size: .88rem; display: flex; gap: 8px; justify-content: center; }

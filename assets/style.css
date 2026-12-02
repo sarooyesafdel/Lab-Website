@@ -208,7 +208,7 @@ section:not(.alt) .paper-link { background: var(--bg-alt); }
 .person .links a:hover, .pi .links a:hover { background: var(--navy); color: #fff; border-color: var(--navy); }
 
 .pi { display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: center; }
-.pi img { width: 220px; height: 270px; border-radius: 24px; object-fit: cover; object-position: center 20%; box-shadow: var(--shadow-lg); }
+.pi img { width: 220px; height: 270px; border-radius: 24px; object-fit: cover; object-position: center top; box-shadow: var(--shadow-lg); }
 .pi h3 { font-family: var(--font-display); font-size: 1.7rem; font-weight: 600; margin-bottom: 2px; }
 .pi .links { display: flex; gap: 8px; flex-wrap: wrap; font-size: .9rem; margin-top: 18px; }
 @media (max-width: 640px) { .pi { grid-template-columns: 1fr; } }

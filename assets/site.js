@@ -4,7 +4,6 @@
    ========================================================== */
 const LAB = {
   name: "Ealey Lab",
-  shortName: "EL",                 // shown in the logo square until you add a logo image
   institution: "School of Nutrition<br>Toronto Metropolitan University",
   address: "TMU MaRS Biomedical Research Facility<br>MaRS Discovery District, West Tower<br>661 University Ave., Suite 1105<br>Toronto, ON M5G 1M1",
   email: "kealey@torontomu.ca",
@@ -35,8 +34,8 @@ const NAV = [
     <header class="site-header">
       <div class="container">
         <a class="brand" href="index.html">
-          <span class="brand-logo">${LAB.shortName}</span>
-          <span>${LAB.name}</span>
+          <img class="brand-img" src="assets/tmu-logo.png" alt="Toronto Metropolitan University">
+          <span class="brand-name">${LAB.name}</span>
         </a>
         <button class="nav-toggle" aria-label="Open menu">&#9776;</button>
         <ul class="nav-links">${links}</ul>
